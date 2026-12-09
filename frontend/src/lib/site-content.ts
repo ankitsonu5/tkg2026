@@ -86,7 +86,7 @@ export const FALLBACK_VENTURES: VentureCard[] = [
     tag: '01 / Flagship enterprise',
     title: 'Kyyba Group',
     description: 'Technology, engineering innovation, and global talent working across borders to create value.',
-    href: '/enterprise-investments',
+    href: 'https://www.kyyba.com/',
     image: '/images/ventures/kyyba-logo-official.png',
     alt: 'Kyyba Group Official Logo',
     pills: ['IT & Engineering', 'Global Talent', 'Scale'],

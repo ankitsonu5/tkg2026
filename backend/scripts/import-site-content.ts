@@ -93,7 +93,7 @@ const ventures = [
     name: 'Kyyba Group',
     cardTag: '01 / Flagship enterprise',
     summary: 'Technology, engineering innovation, and global talent working across borders to create value.',
-    cardHref: '/enterprise-investments',
+    cardHref: 'https://www.kyyba.com/',
     cardImagePath: '/images/ventures/kyyba-logo-official.png',
     cardImageAlt: 'Kyyba Group Official Logo',
     cardPills: ['IT & Engineering', 'Global Talent', 'Scale'],
